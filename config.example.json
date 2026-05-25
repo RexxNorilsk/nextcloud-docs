@@ -1,0 +1,7 @@
+{
+  "nextcloud_url": "https://your-nextcloud.example.com",
+  "user": "your-username",
+  "app_password": "PUT-YOUR-NEXTCLOUD-APP-PASSWORD-HERE",
+  "onlyoffice_url": "https://your-onlyoffice.example.com",
+  "onlyoffice_jwt_secret": "PUT-YOUR-ONLYOFFICE-JWT-SECRET-HERE"
+}

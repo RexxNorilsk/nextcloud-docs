@@ -1,0 +1,14 @@
+# Реальный конфиг с кредами — НИКОГДА не коммитим
+config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Временные файлы
+/tmp/
+*.tmp
+*.swp
+.DS_Store
